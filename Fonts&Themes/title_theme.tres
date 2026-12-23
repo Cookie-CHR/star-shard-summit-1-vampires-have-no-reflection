@@ -1,0 +1,7 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://dv50hfg261vhb"]
+
+[ext_resource type="FontFile" uid="uid://b7ew138aruico" path="res://Fonts&Themes/Chelsea.ttf" id="1_skctk"]
+
+[resource]
+default_font = ExtResource("1_skctk")
+default_font_size = 70

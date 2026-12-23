@@ -1,0 +1,94 @@
+[gd_scene load_steps=7 format=3 uid="uid://b7vkag504ope5"]
+
+[ext_resource type="Script" uid="uid://dqaxy2bgbfxyu" path="res://Autoload/scene_manager.gd" id="1_6ygg5"]
+[ext_resource type="Texture2D" uid="uid://cwld0chplvb76" path="res://Images/background.png" id="2_78hg5"]
+[ext_resource type="Theme" uid="uid://cekv0wd5unu88" path="res://Fonts&Themes/label_theme.tres" id="3_fbiqs"]
+[ext_resource type="PackedScene" uid="uid://d4lyou7m3mdnn" path="res://Audio/mute_button.tscn" id="4_oqrpe"]
+[ext_resource type="Theme" uid="uid://dv50hfg261vhb" path="res://Fonts&Themes/title_theme.tres" id="5_lhb4a"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_xelri"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_6ygg5")
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("2_78hg5")
+centered = false
+
+[node name="fgBlack" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(600, 600)
+scale = Vector2(1000, 1000)
+texture = SubResource("CanvasTexture_xelri")
+
+[node name="fgColored" type="Sprite2D" parent="."]
+modulate = Color(0.662745, 0.552941, 0.580392, 1)
+position = Vector2(600, 600)
+scale = Vector2(985, 985)
+texture = SubResource("CanvasTexture_xelri")
+
+[node name="fgBlack2" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(1800, 600)
+scale = Vector2(1000, 1000)
+texture = SubResource("CanvasTexture_xelri")
+
+[node name="fgColored2" type="Sprite2D" parent="."]
+modulate = Color(0.552429, 0.590436, 0.638087, 1)
+position = Vector2(1800, 600)
+scale = Vector2(985, 985)
+texture = SubResource("CanvasTexture_xelri")
+
+[node name="Menu" type="Button" parent="."]
+offset_left = 1950.0
+offset_top = 1250.0
+offset_right = 2350.0
+offset_bottom = 1350.0
+theme = ExtResource("3_fbiqs")
+text = "Back to main menu"
+
+[node name="Mute" parent="." instance=ExtResource("4_oqrpe")]
+position = Vector2(50, 1250)
+
+[node name="Title" type="Label" parent="."]
+offset_left = 200.0
+offset_top = 200.0
+offset_right = 548.0
+offset_bottom = 286.0
+theme = ExtResource("5_lhb4a")
+text = "Credits"
+
+[node name="Column1" type="Label" parent="."]
+offset_left = 200.0
+offset_top = 400.0
+offset_right = 1000.0
+offset_bottom = 1100.0
+theme = ExtResource("3_fbiqs")
+text = "Game by CookieCHR
+Graphics by CookieCHR
+
+
+Made for Star Shard Summit, whose theme was
+\"Mirror\""
+autowrap_mode = 3
+
+[node name="Column2" type="Label" parent="."]
+offset_left = 1400.0
+offset_top = 200.0
+offset_right = 2200.0
+offset_bottom = 1100.0
+theme = ExtResource("3_fbiqs")
+text = "Music:
+- Main menu: \"Trio for Piano Violin and Viola\" Kevin MacLeod (incompetech.com)
+- Intro: \"Ghost Dance\"  Kevin MacLeod (incompetech.com)
+- Gameplay: \"Dance of the Sugar Plum Fairy\" Čajkovskij - Kevin MacLeod's version
+
+Sounds by freesound.org:
+- Gruñido_03.wav by hachiman935
+- step.wav by _bepis
+- crowdbooing_01.wav by xtrgamr
+
+Fonts by 1001fonts.com:
+- Chelsea Regular
+- IM Fell English"
+autowrap_mode = 3

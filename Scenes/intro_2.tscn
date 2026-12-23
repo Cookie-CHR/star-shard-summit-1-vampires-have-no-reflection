@@ -1,0 +1,149 @@
+[gd_scene load_steps=8 format=3 uid="uid://dp0wmy6o4uio8"]
+
+[ext_resource type="Texture2D" uid="uid://b2t2ehn2i0wmy" path="res://Images/Intro_2.png" id="1_du2ay"]
+[ext_resource type="Script" uid="uid://dqaxy2bgbfxyu" path="res://Autoload/scene_manager.gd" id="1_k3qvs"]
+[ext_resource type="Theme" uid="uid://3oe2u20iayc1" path="res://Fonts&Themes/comic_theme.tres" id="2_du2ay"]
+[ext_resource type="Script" uid="uid://dmselyhliyjq7" path="res://Scenes/intro_2.gd" id="2_h7den"]
+[ext_resource type="Theme" uid="uid://cekv0wd5unu88" path="res://Fonts&Themes/label_theme.tres" id="5_amwdx"]
+[ext_resource type="PackedScene" uid="uid://d4lyou7m3mdnn" path="res://Audio/mute_button.tscn" id="6_jg5u1"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_3arkn"]
+
+[node name="Intro2" type="Node2D"]
+script = ExtResource("1_k3qvs")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_du2ay")
+centered = false
+
+[node name="Shapes" type="Node2D" parent="."]
+script = ExtResource("2_h7den")
+
+[node name="Label0_1" type="Label" parent="Shapes"]
+visible = false
+offset_left = 418.0
+offset_top = 87.0
+offset_right = 1024.0
+offset_bottom = 393.0
+theme = ExtResource("2_du2ay")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "The moment I step foot into that room, they'll instantly know I'm a real vampire!"
+autowrap_mode = 2
+
+[node name="Label0_2" type="Label" parent="Shapes"]
+visible = false
+offset_left = 547.0
+offset_top = 269.0
+offset_right = 1222.0
+offset_bottom = 406.0
+theme = ExtResource("2_du2ay")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "And then they're gonna chase me with pitchforks and torches!"
+autowrap_mode = 2
+
+[node name="Label0_3" type="Label" parent="Shapes"]
+visible = false
+offset_left = 594.0
+offset_top = 437.0
+offset_right = 1205.0
+offset_bottom = 666.0
+theme = ExtResource("2_du2ay")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Ghosty, I need your help"
+autowrap_mode = 2
+
+[node name="Shape1" type="Sprite2D" parent="Shapes"]
+position = Vector2(1838, 301.75)
+scale = Vector2(996, 604.5)
+texture = SubResource("CanvasTexture_3arkn")
+
+[node name="Label1_1" type="Label" parent="Shapes"]
+visible = false
+offset_left = 1635.0
+offset_top = 153.0
+offset_right = 1906.0
+offset_bottom = 382.0
+theme = ExtResource("2_du2ay")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 26
+text = "Alright, Vlady..."
+autowrap_mode = 2
+
+[node name="Label1_2" type="Label" parent="Shapes"]
+visible = false
+offset_left = 1552.0
+offset_top = 262.0
+offset_right = 1823.0
+offset_bottom = 491.0
+theme = ExtResource("2_du2ay")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "I have an idea, but it's risky and difficult..."
+autowrap_mode = 2
+
+[node name="Shape2" type="Sprite2D" parent="Shapes"]
+position = Vector2(752, 943.5)
+scale = Vector2(1384, 695)
+texture = SubResource("CanvasTexture_3arkn")
+
+[node name="Label2_1" type="Label" parent="Shapes"]
+visible = false
+offset_left = 112.0
+offset_top = 638.0
+offset_right = 1277.0
+offset_bottom = 867.0
+theme = ExtResource("2_du2ay")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "I'll populate the big mirror and transform into you, and imitate your every move."
+autowrap_mode = 2
+
+[node name="Label2_2" type="Label" parent="Shapes"]
+visible = false
+offset_left = 462.0
+offset_top = 1189.0
+offset_right = 1015.0
+offset_bottom = 1251.0
+theme = ExtResource("2_du2ay")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 26
+text = "Too risky! is there no other way?"
+autowrap_mode = 2
+
+[node name="Shape3" type="Sprite2D" parent="Shapes"]
+position = Vector2(1887.5, 943.5)
+scale = Vector2(913, 695)
+texture = SubResource("CanvasTexture_3arkn")
+
+[node name="Label3_1" type="Label" parent="Shapes"]
+visible = false
+offset_left = 1578.0
+offset_top = 649.0
+offset_right = 2135.0
+offset_bottom = 752.0
+theme = ExtResource("2_du2ay")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Vladimir ivanovic Nosferatov!"
+autowrap_mode = 2
+
+[node name="Label3_2" type="Label" parent="Shapes"]
+visible = false
+offset_left = 1635.0
+offset_top = 1193.0
+offset_right = 2272.0
+offset_bottom = 1275.0
+theme = ExtResource("2_du2ay")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 26
+text = "No, there's not! It's my turn!"
+autowrap_mode = 2
+
+[node name="Play" type="Button" parent="."]
+offset_left = 2150.0
+offset_top = 1250.0
+offset_right = 2350.0
+offset_bottom = 1350.0
+theme = ExtResource("5_amwdx")
+text = "Next
+"
+
+[node name="Mute" parent="." instance=ExtResource("6_jg5u1")]
+position = Vector2(50, 1250)

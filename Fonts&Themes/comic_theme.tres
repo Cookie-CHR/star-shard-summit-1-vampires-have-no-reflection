@@ -1,0 +1,8 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://3oe2u20iayc1"]
+
+[ext_resource type="FontFile" uid="uid://wqwrcjikry8d" path="res://Fonts&Themes/im-fell-english.roman.ttf" id="1_u6m1a"]
+
+[resource]
+default_font = ExtResource("1_u6m1a")
+default_font_size = 33
+Label/constants/line_spacing = 2

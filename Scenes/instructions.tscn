@@ -1,0 +1,106 @@
+[gd_scene load_steps=10 format=3 uid="uid://bdoqqikmw8kbi"]
+
+[ext_resource type="Script" uid="uid://dqaxy2bgbfxyu" path="res://Autoload/scene_manager.gd" id="1_4ddv6"]
+[ext_resource type="Texture2D" uid="uid://cwld0chplvb76" path="res://Images/background.png" id="2_tmyy2"]
+[ext_resource type="Texture2D" uid="uid://cwuk4wiu8n2o" path="res://Components/vampire/vampire_drink.png" id="3_3oir0"]
+[ext_resource type="Theme" uid="uid://cekv0wd5unu88" path="res://Fonts&Themes/label_theme.tres" id="3_6ewg4"]
+[ext_resource type="PackedScene" uid="uid://d4lyou7m3mdnn" path="res://Audio/mute_button.tscn" id="4_37630"]
+[ext_resource type="Texture2D" uid="uid://dyygktoh5uxa1" path="res://Images/instructions.png" id="4_bxjdl"]
+[ext_resource type="Theme" uid="uid://dv50hfg261vhb" path="res://Fonts&Themes/title_theme.tres" id="5_mmn3f"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_bxjdl"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_3oir0"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_4ddv6")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+modulate = Color(0.662745, 0.552941, 0.580392, 1)
+position = Vector2(1200, 700)
+scale = Vector2(2400, 1400)
+texture = SubResource("CanvasTexture_bxjdl")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(788, -3)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("2_tmyy2")
+centered = false
+
+[node name="Vampire" type="Sprite2D" parent="Background"]
+position = Vector2(800, 550)
+texture = ExtResource("3_3oir0")
+
+[node name="You" type="Sprite2D" parent="Background"]
+modulate = Color(0.701961, 0.890196, 1, 0.847059)
+position = Vector2(1600, 550)
+texture = ExtResource("3_3oir0")
+flip_h = true
+
+[node name="fgBlack" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(420, 700)
+scale = Vector2(820, 1406.86)
+texture = SubResource("CanvasTexture_3oir0")
+
+[node name="fgColored" type="Sprite2D" parent="."]
+modulate = Color(0.662745, 0.552941, 0.580392, 1)
+position = Vector2(408, 700)
+scale = Vector2(830, 1400)
+texture = SubResource("CanvasTexture_3oir0")
+
+[node name="fgBlack2" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(1200, 1100)
+scale = Vector2(2400, 565)
+texture = SubResource("CanvasTexture_3oir0")
+
+[node name="fgColored2" type="Sprite2D" parent="."]
+modulate = Color(0.662745, 0.552941, 0.580392, 1)
+position = Vector2(1200, 1100)
+scale = Vector2(2400, 550)
+texture = SubResource("CanvasTexture_3oir0")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+position = Vector2(1227, 1064)
+texture = ExtResource("4_bxjdl")
+
+[node name="Menu" type="Button" parent="."]
+offset_left = 1700.0
+offset_top = 1250.0
+offset_right = 2100.0
+offset_bottom = 1350.0
+theme = ExtResource("3_6ewg4")
+text = "Back to main menu"
+
+[node name="Intro" type="Button" parent="."]
+offset_left = 2150.0
+offset_top = 1250.0
+offset_right = 2350.0
+offset_bottom = 1350.0
+theme = ExtResource("3_6ewg4")
+text = "Play"
+
+[node name="Mute" parent="." instance=ExtResource("4_37630")]
+position = Vector2(50, 1250)
+
+[node name="Title" type="Label" parent="."]
+offset_left = 50.0
+offset_top = 82.0
+offset_right = 398.0
+offset_bottom = 168.0
+theme = ExtResource("5_mmn3f")
+text = "Instructions"
+
+[node name="Label" type="Label" parent="."]
+offset_left = 50.0
+offset_top = 200.0
+offset_right = 713.0
+offset_bottom = 467.0
+theme = ExtResource("3_6ewg4")
+text = "Help your vampire friend by pretending to be his reflection in the mirror.
+
+Replicate his actions, and mind that they must be reflected!"
+autowrap_mode = 3

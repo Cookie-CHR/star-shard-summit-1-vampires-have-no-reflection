@@ -1,0 +1,65 @@
+[gd_scene load_steps=7 format=3 uid="uid://cwlmq6kb5nbhy"]
+
+[ext_resource type="Texture2D" uid="uid://cwld0chplvb76" path="res://Images/background.png" id="1_uuvo2"]
+[ext_resource type="Script" uid="uid://dqaxy2bgbfxyu" path="res://Autoload/scene_manager.gd" id="1_vv2mt"]
+[ext_resource type="Theme" uid="uid://cekv0wd5unu88" path="res://Fonts&Themes/label_theme.tres" id="4_066si"]
+[ext_resource type="PackedScene" uid="uid://d4lyou7m3mdnn" path="res://Audio/mute_button.tscn" id="4_ybtgo"]
+[ext_resource type="Theme" uid="uid://dv50hfg261vhb" path="res://Fonts&Themes/title_theme.tres" id="5_08hyl"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_wwsa2"]
+
+[node name="Menu" type="Node2D"]
+script = ExtResource("1_vv2mt")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(520, 4)
+texture = ExtResource("1_uuvo2")
+centered = false
+
+[node name="fgBlack" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(420, 700)
+scale = Vector2(820, 1406.86)
+texture = SubResource("CanvasTexture_wwsa2")
+
+[node name="fgColored" type="Sprite2D" parent="."]
+modulate = Color(0.662745, 0.552941, 0.580392, 1)
+position = Vector2(408, 700)
+scale = Vector2(830, 1400)
+texture = SubResource("CanvasTexture_wwsa2")
+
+[node name="Intro" type="Button" parent="."]
+offset_left = 50.0
+offset_top = 400.0
+offset_right = 450.0
+offset_bottom = 500.0
+theme = ExtResource("4_066si")
+text = "Play"
+
+[node name="Instructions" type="Button" parent="."]
+offset_left = 50.0
+offset_top = 550.0
+offset_right = 450.0
+offset_bottom = 650.0
+theme = ExtResource("4_066si")
+text = "Instructions"
+
+[node name="Credits" type="Button" parent="."]
+offset_left = 50.0
+offset_top = 700.0
+offset_right = 450.0
+offset_bottom = 800.0
+theme = ExtResource("4_066si")
+text = "Credits"
+
+[node name="Title" type="Label" parent="."]
+offset_left = 50.0
+offset_top = 82.0
+offset_right = 885.0
+offset_bottom = 254.0
+theme = ExtResource("5_08hyl")
+text = "Vampires have no reflection"
+autowrap_mode = 2
+
+[node name="Mute" parent="." instance=ExtResource("4_ybtgo")]
+position = Vector2(50, 1250)

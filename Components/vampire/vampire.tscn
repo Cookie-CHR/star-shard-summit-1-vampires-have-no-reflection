@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://cxfc028g64hdc"]
+
+[ext_resource type="Texture2D" uid="uid://b4i6dwoakoerc" path="res://Components/vampire/vampire.png" id="1_0h6sq"]
+[ext_resource type="PackedScene" uid="uid://dfj4lbamcqu3" path="res://Components/player/character.tscn" id="1_wwsna"]
+[ext_resource type="Script" uid="uid://bb1xkdgm6bya7" path="res://Components/vampire/vampire.gd" id="2_1d4xd"]
+
+[node name="Vampire" instance=ExtResource("1_wwsna")]
+script = ExtResource("2_1d4xd")
+min_x = 200
+max_x = 1000
+
+[node name="Sprite2D" type="Sprite2D" parent="." index="0"]
+texture = ExtResource("1_0h6sq")
+
+[node name="Timer" type="Timer" parent="." index="1"]
+wait_time = 2.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

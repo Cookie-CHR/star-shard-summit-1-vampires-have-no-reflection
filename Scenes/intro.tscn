@@ -1,0 +1,102 @@
+[gd_scene load_steps=10 format=3 uid="uid://cjhw1h3q4abqj"]
+
+[ext_resource type="Script" uid="uid://dqaxy2bgbfxyu" path="res://Autoload/scene_manager.gd" id="1_duh1u"]
+[ext_resource type="Texture2D" uid="uid://bmoc8evticfn6" path="res://Images/intro.png" id="2_alxvg"]
+[ext_resource type="Theme" uid="uid://cekv0wd5unu88" path="res://Fonts&Themes/label_theme.tres" id="3_geirw"]
+[ext_resource type="Script" uid="uid://dls3ivtij2w2e" path="res://Scenes/intro.gd" id="3_hwjxs"]
+[ext_resource type="PackedScene" uid="uid://d4lyou7m3mdnn" path="res://Audio/mute_button.tscn" id="4_hwjxs"]
+[ext_resource type="Theme" uid="uid://3oe2u20iayc1" path="res://Fonts&Themes/comic_theme.tres" id="4_rsiac"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_rsiac"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_3bmuq"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_nn7w8"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_duh1u")
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("2_alxvg")
+centered = false
+
+[node name="Shapes" type="Node2D" parent="."]
+script = ExtResource("3_hwjxs")
+
+[node name="Shape1" type="Sprite2D" parent="Shapes"]
+position = Vector2(1666.5, 326.75)
+scale = Vector2(1397, 654.5)
+texture = SubResource("CanvasTexture_rsiac")
+
+[node name="Shape2" type="Sprite2D" parent="Shapes"]
+position = Vector2(369.75, 1000)
+scale = Vector2(740.5, 633.5)
+texture = SubResource("CanvasTexture_3bmuq")
+
+[node name="Shape3" type="Sprite2D" parent="Shapes"]
+position = Vector2(1090.5, 990)
+scale = Vector2(789, 644)
+texture = SubResource("CanvasTexture_nn7w8")
+
+[node name="Label3_1" type="Label" parent="Shapes"]
+visible = false
+offset_left = 804.0
+offset_top = 740.0
+offset_right = 1081.0
+offset_bottom = 902.0
+theme = ExtResource("4_rsiac")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Ghosty, we have a  huge problem here!"
+autowrap_mode = 2
+
+[node name="Label3_2" type="Label" parent="Shapes"]
+visible = false
+offset_left = 829.0
+offset_top = 1159.0
+offset_right = 1072.0
+offset_bottom = 1316.0
+theme = ExtResource("4_rsiac")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Zzz...
+Huh?
+"
+autowrap_mode = 2
+
+[node name="Shape4" type="Sprite2D" parent="Shapes"]
+position = Vector2(1912.5, 990)
+scale = Vector2(915, 644)
+texture = SubResource("CanvasTexture_nn7w8")
+
+[node name="Label4_1" type="Label" parent="Shapes"]
+visible = false
+offset_left = 1528.0
+offset_top = 714.0
+offset_right = 2329.0
+offset_bottom = 860.0
+theme = ExtResource("4_rsiac")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "What's the matter, Vlady? I thought getting the role of the vampire would've been a piece of cake for you!"
+autowrap_mode = 2
+
+[node name="Label4_2" type="Label" parent="Shapes"]
+visible = false
+offset_left = 1790.0
+offset_top = 954.0
+offset_right = 2029.0
+offset_bottom = 1438.0
+theme = ExtResource("4_rsiac")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "I can't go in there, there's a giant mirror in that room!"
+autowrap_mode = 2
+
+[node name="intro_2" type="Button" parent="."]
+offset_left = 2150.0
+offset_top = 1250.0
+offset_right = 2350.0
+offset_bottom = 1350.0
+theme = ExtResource("3_geirw")
+text = "Next
+"
+
+[node name="Mute" parent="." instance=ExtResource("4_hwjxs")]
+position = Vector2(50, 1250)

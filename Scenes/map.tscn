@@ -1,0 +1,40 @@
+[gd_scene load_steps=7 format=3 uid="uid://hgg2xhkfk2fh"]
+
+[ext_resource type="Script" uid="uid://dqaxy2bgbfxyu" path="res://Autoload/scene_manager.gd" id="1_amtj3"]
+[ext_resource type="Texture2D" uid="uid://cwld0chplvb76" path="res://Images/background.png" id="2_n8e6r"]
+[ext_resource type="Theme" uid="uid://cekv0wd5unu88" path="res://Fonts&Themes/label_theme.tres" id="3_yromi"]
+[ext_resource type="PackedScene" uid="uid://d4lyou7m3mdnn" path="res://Audio/mute_button.tscn" id="4_i0jip"]
+[ext_resource type="Theme" uid="uid://dv50hfg261vhb" path="res://Fonts&Themes/title_theme.tres" id="5_ien6d"]
+[ext_resource type="Script" uid="uid://bwqobjaek6uq6" path="res://Components/Map.gd" id="6_a28a0"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_amtj3")
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("2_n8e6r")
+centered = false
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="Menu" type="Button" parent="."]
+offset_left = 850.0
+offset_top = 600.0
+offset_right = 1150.0
+offset_bottom = 650.0
+theme = ExtResource("3_yromi")
+text = "Back to main menu"
+
+[node name="Mute" parent="." instance=ExtResource("4_i0jip")]
+position = Vector2(50, 600)
+
+[node name="Title" type="Label" parent="."]
+offset_left = 50.0
+offset_top = 82.0
+offset_right = 398.0
+offset_bottom = 168.0
+theme = ExtResource("5_ien6d")
+text = "Select level"
+
+[node name="Node2D" type="Node2D" parent="."]
+position = Vector2(50, 200)
+script = ExtResource("6_a28a0")

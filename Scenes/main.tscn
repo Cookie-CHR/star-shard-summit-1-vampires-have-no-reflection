@@ -1,0 +1,43 @@
+[gd_scene load_steps=7 format=3 uid="uid://b2rcau3tb5dfd"]
+
+[ext_resource type="Texture2D" uid="uid://cwld0chplvb76" path="res://Images/background.png" id="1_jjgbg"]
+[ext_resource type="Script" uid="uid://cnk666q1sk73w" path="res://Scenes/main.gd" id="1_jjvhh"]
+[ext_resource type="PackedScene" uid="uid://dkbyd4hmxigl6" path="res://Components/player/player.tscn" id="2_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://cxfc028g64hdc" path="res://Components/vampire/vampire.tscn" id="3_8gbba"]
+[ext_resource type="Texture2D" uid="uid://c2ndexli8kkb7" path="res://Images/speech_bubble.png" id="5_21xkr"]
+[ext_resource type="Theme" uid="uid://3oe2u20iayc1" path="res://Fonts&Themes/comic_theme.tres" id="6_6bp64"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_jjvhh")
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("1_jjgbg")
+centered = false
+
+[node name="Player" parent="." instance=ExtResource("2_bo1nx")]
+position = Vector2(1800, 750)
+
+[node name="Vampire" parent="." instance=ExtResource("3_8gbba")]
+position = Vector2(600, 744)
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 1.5
+
+[node name="bad_end" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(538.5, 1270.5)
+texture = ExtResource("5_21xkr")
+
+[node name="Label" type="Label" parent="bad_end"]
+offset_left = -350.5
+offset_top = -75.5
+offset_right = 90.5
+offset_bottom = 14.5
+theme = ExtResource("6_6bp64")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 70
+text = "Wait a second..."
+
+[connection signal="update_player" from="Player" to="." method="_on_update_p"]
+[connection signal="update_vampire" from="Vampire" to="." method="_on_update_v"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

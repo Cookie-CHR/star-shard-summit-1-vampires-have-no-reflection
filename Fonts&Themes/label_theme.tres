@@ -1,0 +1,43 @@
+[gd_resource type="Theme" load_steps=6 format=3 uid="uid://cekv0wd5unu88"]
+
+[ext_resource type="FontFile" uid="uid://b7ew138aruico" path="res://Fonts&Themes/Chelsea.ttf" id="1_h0a51"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ejxkq"]
+bg_color = Color(0.443137, 0.333333, 0.360784, 0.666667)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ceyod"]
+bg_color = Color(0.333333, 0.192157, 0.227451, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h0a51"]
+bg_color = Color(0.333333, 0.192157, 0.227451, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_toicf"]
+bg_color = Color(0.443137, 0.333333, 0.360784, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+
+[resource]
+default_font = ExtResource("1_h0a51")
+default_font_size = 40
+Button/styles/disabled = SubResource("StyleBoxFlat_ejxkq")
+Button/styles/focus = SubResource("StyleBoxFlat_ceyod")
+Button/styles/hover = SubResource("StyleBoxFlat_h0a51")
+Button/styles/normal = SubResource("StyleBoxFlat_toicf")

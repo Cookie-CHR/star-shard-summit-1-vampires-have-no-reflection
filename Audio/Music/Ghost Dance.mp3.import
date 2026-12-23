@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://de6wgo7s6inb"
+path="res://.godot/imported/Ghost Dance.mp3-87506b26fcf40ee2c0d30938b0eedfa4.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/Ghost Dance.mp3"
+dest_files=["res://.godot/imported/Ghost Dance.mp3-87506b26fcf40ee2c0d30938b0eedfa4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
